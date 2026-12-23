@@ -1,0 +1,2 @@
+Stroke data (traits/*.json): from Hanzi Writer Data 2.0.1, derived from Make Me a Hanzi and the fonts of Arphic Technology.
+Licence: Arphic Public License, full text in ARPHICPL.txt. Change made here: characters grouped into one file per lesson.

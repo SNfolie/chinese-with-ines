@@ -1,0 +1,10 @@
+Word and syllable recordings
+Audio-CMN (2015), https://github.com/hugolpz/audio-cmn
+Words: Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Syllables: Chen Wang, Hugo Pierre Lopez.
+Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/
+Changes made here: silence trimmed, volume levelled, re-encoded as MP3 and grouped into one file per lesson
+(audio/m01.mp3 to m30.mp3, together with some computer-made words, and audio/s00.mp3).
+The adapted recordings are offered under the same licence, CC BY-SA 4.0.
+
+Sentences, dialogues and the words that Audio-CMN does not have
+Computer-made with Kokoro-82M v1.1-zh by hexgrad, Apache License 2.0, https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh

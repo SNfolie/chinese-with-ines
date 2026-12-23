@@ -1,0 +1,70 @@
+/* Fait par outils/src/appli.py : couleurs de jour, puis de nuit */
+.dehors .menu,.dehors .score{display:none!important}
+.dehors .une{min-height:calc(100vh - 62px);min-height:calc(100dvh - 62px)}
+.entree{display:grid;gap:14px;max-width:520px}
+.entree button{justify-self:start}
+.noms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px}
+textarea{width:100%;font:15px/1.4 ui-monospace,Menlo,Consolas,monospace;color:inherit;background:var(--paper);border:2px solid var(--line);border-radius:15px;padding:11px 14px;resize:vertical;font-size:16px}
+.pan .champ{max-width:none}
+.pan .champ input,.pan textarea{background:#fff;color:#2b1030;border-color:#2b1030}
+.pan .clair{background:#fff;color:#2b1030}
+.pan .souligne{padding-inline:0}
+.erreur{color:#8f1d0c;font-weight:600}
+@media(prefers-color-scheme:dark){.erreur{color:#ffb3a3}}
+.pan .erreur{color:#8f1d0c}
+.transfert{display:grid;gap:10px;max-width:520px}
+.pas{display:grid;gap:12px;max-width:520px}
+.pas li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center}
+.pas .ico{width:52px;height:52px;border-radius:16px;background:#2b1030;color:#ffc933}
+.pas b{display:block;font:700 20px/1.2 Gabarito,sans-serif}
+.bloc .pas .ico{background:var(--sun);color:#2b1030}
+.lienclasse,.code{background:#fff;color:#2b1030;border-radius:13px;padding:11px 16px;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+.lienclasse{display:inline-block;font-weight:600}
+.code{font:15px/1.4 ui-monospace,Menlo,Consolas,monospace;max-height:170px;overflow:auto}
+.boite{background:var(--tint);border-radius:22px;padding:18px 20px;margin-top:16px;display:grid;gap:13px;max-width:680px}
+.boite .rang{margin:0}
+.reglage .rang{justify-content:flex-end}
+#poche{position:fixed;inset:auto 12px calc(80px + env(safe-area-inset-bottom,0px));margin:auto;max-width:460px;background:#2b1030;color:#fff;border-radius:18px;padding:13px 18px 16px;display:flex;gap:12px;align-items:center;font-weight:600;line-height:1.3;z-index:7;overflow:hidden;box-shadow:0 8px 26px #2b10304d}
+#poche i{position:absolute;left:0;bottom:0;height:5px;background:#ffc933;transition:width .3s}
+.enjeu #poche{display:none}
+.eleves{display:grid;gap:8px}
+.tetes,.eleve{display:grid;grid-template-columns:minmax(0,1.8fr) repeat(5,minmax(0,1fr));gap:14px;align-items:center;text-align:start;width:100%;padding:10px 18px}
+.tetes{color:var(--soft);font-size:15px;font-weight:600;padding-block:0}
+.eleve{border:2px solid var(--line);border-radius:18px;font-weight:600;min-height:64px;background:var(--paper)}
+.eleve:hover{border-color:var(--sun);background:var(--tint)}
+.eleve>b{font:700 19px/1.2 Gabarito,sans-serif;overflow-wrap:anywhere}
+.eleve span{display:grid;line-height:1.25}
+.eleve em{display:none;font-style:normal;font-weight:500;font-size:14px;color:var(--soft)}
+#eleve{width:min(94vw,640px)}
+#eleve h2{margin:0 50px 6px 0;overflow-wrap:anywhere}
+#eleve details{margin-top:14px}
+#eleve summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+#eleve .noms,#eleve .rang{margin-top:12px}
+#eleve .petit{color:var(--soft)}
+.suivi{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:7px;margin:18px 0 10px}
+.suivi div{background:var(--tint);border-radius:11px;padding:6px 8px 9px;display:grid;gap:4px}
+.suivi b{font:700 17px Gabarito,sans-serif}
+.suivi .jauge{height:6px}
+.suivi .reussi{background:#c92a1c;color:#fff}
+.suivi .reussi .jauge{background:#ffffff4d}
+.suivi .reussi .jauge i{background:#fff}
+@media(max-width:860px){.tetes{display:none}
+.eleve{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 12px;padding:14px 16px;align-items:start}
+.eleve>b{grid-column:1/-1}
+.eleve em{display:block}
+nav.bas{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+}
+.petit{font-size:15px;line-height:1.45;max-width:48ch}
+.pan .petit{color:#4a2c12}
+.bande .lienclasse{margin-top:18px}
+.haut{padding-top:calc(10px + env(safe-area-inset-top,0px))}
+#jeu>header{padding-top:calc(10px + env(safe-area-inset-top,0px))}
+#ask{max-height:calc(92dvh - env(safe-area-inset-top,0px))}
+@media(max-width:860px){.dehors{padding-bottom:0}
+.dehors .une .img{height:28vh;min-height:170px}
+.reglage:has(.rang){grid-template-columns:1fr}
+.reglage .rang{justify-content:flex-start}
+}
+@media(display-mode:standalone){body{overscroll-behavior-y:none}
+button,.menu,.haut,.vignette{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chinese with Inès</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preload" href="fonts/kai.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Learn Chinese lesson by lesson: words, grammar, listening, writing by hand and speaking. Works without internet.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Chinese with Inès"><meta property="og:description" content="Learn Chinese lesson by lesson: words, grammar, listening, writing by hand and speaking. Works without internet."><meta property="og:type" content="website"><meta property="og:url" content="https://snfolie.github.io/chinese-with-ines/"><meta property="og:image" content="https://snfolie.github.io/chinese-with-ines/img/apercu.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#1f0d26" media="(prefers-color-scheme:dark)">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Inès"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="img/icone-192.png" type="image/png"><link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="appli.css">
+</head>
+<body>
+<header class="haut">
+  <a class="marque" href="#home"><img src="img/ines-rond.webp" alt="" width="40" height="40"><b>Chinese with Inès</b></a>
+  <nav class="menu" aria-label="Main"></nav>
+  <a class="score" href="#progress" id="score" aria-label="Your progress"></a>
+</header>
+<main id="vue" tabindex="-1">
+  <section class="une"><div class="pan"><h1>Learn Chinese, one lesson at a time</h1><p class="grosp">Thirty lessons with words, grammar, listening, writing and speaking.</p><p id="attente" class="soft">Opening your course…</p></div><div class="img"><img src="img/ines.webp" alt="Inès, your teacher, at a café table"></div></section>
+</main>
+<nav class="bas menu" aria-label="Main"></nav>
+
+<section id="jeu" hidden aria-label="Practice">
+  <header><button type="button" id="quitte" aria-label="Leave"></button><div class="milieu"><p id="titrejeu"></p><div id="barre"><i></i></div></div><span id="compte"></span><span id="xpjeu"></span><span id="optjeu"></span></header>
+  <div id="zone"></div>
+  <footer><div id="retour" hidden aria-live="polite"></div><div id="pied"></div></footer>
+</section>
+
+<dialog id="fiche" aria-label="Word"></dialog>
+<dialog id="quitter"><h2>Leave this session?</h2><p>You keep the experience you earned. You can pick up where you left off from the home page.</p><div class="rang"><button type="button" class="clair" id="reste">Keep going</button><button type="button" class="go" id="pars">Leave</button></div></dialog>
+<dialog id="ask" aria-label="Ask Inès"><header><img src="img/ines-rond.webp" alt="" width="44" height="44"><h2>Ask Inès</h2><button type="button" id="fermeask" aria-label="Close"></button></header><div class="fil" id="filask" aria-live="polite"></div><form id="formask"><input type="text" id="question" placeholder="Why is it 两 and not 二?" autocomplete="off" aria-label="Your question"><button class="go" type="submit">Ask</button></form></dialog>
+
+<script src="hanzi-writer.min.js"></script>
+<script src="outils.js"></script>
+<script src="son.js"></script>
+<script src="analyse.js"></script>
+<script src="exos.js"></script>
+<script src="fusion.js"></script>
+<script src="jeu.js"></script>
+<script src="profil.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
